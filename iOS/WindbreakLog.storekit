@@ -1,0 +1,27 @@
+{
+  "identifier" : "windbreaklog",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "windbreaklog_pro",
+      "localizations" : [
+        {
+          "description" : "Windbreak Log Pro unlocks unlimited checks and pro features.",
+          "displayName" : "Windbreak Log Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "windbreaklog_pro",
+      "referenceName" : "Windbreak Log Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {},
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
